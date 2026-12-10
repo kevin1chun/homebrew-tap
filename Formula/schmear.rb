@@ -1,8 +1,8 @@
 class Schmear < Formula
   desc "Spread delegated agent tasks across your AI subscriptions"
   homepage "https://github.com/kevin1chun/schmear"
-  url "https://registry.npmjs.org/schmear/-/schmear-0.8.0.tgz"
-  sha256 "fe75f14a2bd868ff1a08c278fb115aebe626aa62affbaa9fdfdc9f1da2bb00cb"
+  url "https://registry.npmjs.org/schmear/-/schmear-0.9.0.tgz"
+  sha256 "6cfa1bf0b6b1644eded9ab9d0272f5fbc541bb7c758fe42ca8516a0a639bc53e"
   license "MIT"
 
   depends_on "node"
