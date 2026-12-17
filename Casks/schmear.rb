@@ -9,7 +9,7 @@ cask "schmear" do
 
   depends_on arch: :arm64
   depends_on formula: "kevin1chun/tap/schmear"
-  depends_on macos: :sonoma
+  depends_on macos: :golden_gate
 
   app "Schmear.app"
 
