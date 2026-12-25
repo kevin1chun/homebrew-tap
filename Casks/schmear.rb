@@ -1,6 +1,6 @@
 cask "schmear" do
-  version "0.11.6"
-  sha256 "5e5ac5f0ed15a9aea141cb8db16a6b257eef138299bbe55220ec32ba0af07289"
+  version "0.11.9"
+  sha256 "062a5c77465efc42362023b5c12ae0f8d358fad9ac68fde8392bfac0948030dc"
 
   url "https://github.com/kevin1chun/schmear/releases/download/v#{version}/Schmear.zip"
   name "Schmear"
